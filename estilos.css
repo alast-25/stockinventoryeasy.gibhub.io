@@ -1,0 +1,18 @@
+h1 {
+    text-align: center;
+    color: #000000;
+    margin-top: 20px;
+}
+
+/* Clase para resaltar la fila al buscar */
+.resaltado {
+    background-color: #ccffcc !important;
+    font-weight: bold;
+    transition: background-color 0.4s ease;
+}
+
+/* Estilo para las celdas editables al pasar el ratón */
+td[contenteditable="true"]:hover {
+    background-color: #e2f8ff;
+    cursor: text;
+}
